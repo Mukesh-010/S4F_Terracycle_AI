@@ -26,7 +26,7 @@ Unlike conventional waste classifiers that only identify isolated material label
 
 ### 1. Clone the repository
 ```bash
-git clone <your-repo-url>
+git clone <https://github.com/Mukesh-010/S4F_Terracycle_AI.git>
 cd TerraCycle-AI-YOLO
 ```
 
